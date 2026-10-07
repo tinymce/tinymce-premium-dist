@@ -1,0 +1,45 @@
+{
+	"name": "tinymce/tinymce-premium",
+	"version": "8.10.0",
+	"description": "Premium plugins for the TinyMCE rich text editor",
+	"license": [
+		"SEE LICENSE IN license.md"
+	],
+	"keywords": [
+		"wysiwyg",
+		"tinymce",
+		"richtext",
+		"javascript",
+		"html",
+		"text",
+		"rich editor",
+		"rich text editor",
+		"rte",
+		"rich text",
+		"contenteditable",
+		"editing"
+	],
+	"homepage": "https://www.tiny.cloud/",
+	"type": "component",
+	"extra": {
+		"component": {
+			"scripts": [
+				"plugins/*/plugin.js",
+				"icons/*/icons.js"
+			],
+			"files": [
+				"plugins/**",
+				"skins/**",
+				"icons/**",
+				"langs/**"
+			]
+		}
+	},
+	"archive": {
+		"exclude": [
+			"README.md",
+			"package.json",
+			"CHANGELOG.md"
+		]
+	}
+}

@@ -1,0 +1,41 @@
+{
+  "version": "8.10.0",
+  "exports": {
+    "./plugins/*.js": "./plugins/*.js",
+    "./plugins/*.css": "./plugins/*.css",
+    "./plugins/*": {
+      "import": "./plugins/*/index.js",
+      "require": "./plugins/*/index.js"
+    },
+    "./skins/content/*": "./skins/content/*",
+    "./skins/ui/*": "./skins/ui/*",
+    "./icons/*": "./icons/*",
+    "./langs/*": "./langs/*",
+    "./plugins/inlinecss": {
+      "import": "./plugins/inlinecss/index.js",
+      "require": "./plugins/inlinecss/index.js"
+    }
+  },
+  "name": "tinymce-premium",
+  "description": "Premium plugins for the TinyMCE rich text editor",
+  "author": "Ephox Corporation DBA Tiny Technologies, Inc",
+  "license": "SEE LICENSE IN license.md",
+  "keywords": [
+    "wysiwyg",
+    "tinymce",
+    "richtext",
+    "javascript",
+    "html",
+    "text",
+    "rich editor",
+    "rich text editor",
+    "rte",
+    "rich text",
+    "contenteditable",
+    "editing"
+  ],
+  "homepage": "https://www.tiny.cloud/",
+  "bugs": {
+    "url": "https://www.tiny.cloud/docs/tinymce/latest/support/"
+  }
+}
