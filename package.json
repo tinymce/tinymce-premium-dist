@@ -1,5 +1,5 @@
 {
-  "version": "8.10.0",
+  "version": "8.11.0",
   "exports": {
     "./plugins/*.js": "./plugins/*.js",
     "./plugins/*.css": "./plugins/*.css",
