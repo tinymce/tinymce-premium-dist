@@ -43,6 +43,7 @@ tinymce.addI18n("vi", {
   "Change length": "Thay \u0111\u1ed5i \u0111\u1ed9 d\xe0i",
   "Change tone": "Thay \u0111\u1ed5i t\xf4ng gi\u1ecdng",
   "Chat History": "L\u1ecbch s\u1eed tr\xf2 chuy\u1ec7n",
+  "Chat actions": "H\xe0nh \u0111\u1ed9ng cu\u1ed9c tr\xf2 chuy\u1ec7n",
   "Chat commands": "L\u1ec7nh tr\xf2 chuy\u1ec7n",
   "Check the text for errors in grammar, spelling, and punctuation.": "Ki\u1ec3m tra l\u1ed7i ng\u1eef ph\xe1p, ch\xednh t\u1ea3, v\xe0 d\u1ea5u c\xe2u trong v\u0103n b\u1ea3n.",
   "Chinese (Simplified)": "Ti\u1ebfng Trung Qu\u1ed1c (Gi\u1ea3n th\u1ec3)",
@@ -151,5 +152,6 @@ tinymce.addI18n("vi", {
   "View details": "Xem chi ti\u1ebft",
   "Web search": "T\xecm ki\u1ebfm web",
   "Web search:": "T\xecm ki\u1ebfm web:",
-  "Yes": "C\xf3"
+  "Yes": "C\xf3",
+  "{0} pending": "{0} \u0111ang ch\u1edd x\u1eed l\xfd"
 });

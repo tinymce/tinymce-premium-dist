@@ -43,6 +43,7 @@ tinymce.addI18n("id", {
   "Change length": "Ubah panjang",
   "Change tone": "Ubah nada",
   "Chat History": "Riwayat Obrolan",
+  "Chat actions": "Tindakan obrolan",
   "Chat commands": "Perintah obrolan",
   "Check the text for errors in grammar, spelling, and punctuation.": "Periksa teks untuk kesalahan dalam tata bahasa, ejaan, dan tanda baca.",
   "Chinese (Simplified)": "Mandarin (Sederhana)",
@@ -151,5 +152,6 @@ tinymce.addI18n("id", {
   "View details": "Lihat detail",
   "Web search": "Pencarian web",
   "Web search:": "Pencarian web:",
-  "Yes": "Ya"
+  "Yes": "Ya",
+  "{0} pending": "{0} tertunda"
 });

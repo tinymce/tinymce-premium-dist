@@ -4,7 +4,7 @@
  * Copyright (c) 2023 Ephox Corporation DBA Tiny Technologies, Inc.
  * Licensed under the Tiny commercial license. See https://www.tiny.cloud/legal/
  *
- * Version: 8.11.0-1280
+ * Version: 8.11.0-1
  */
 
 tinymce.IconManager.add('thin', {

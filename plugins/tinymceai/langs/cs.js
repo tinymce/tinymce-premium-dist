@@ -43,6 +43,7 @@ tinymce.addI18n("cs", {
   "Change length": "Zm\u011bnit d\xe9lku",
   "Change tone": "Zm\u011bnit t\xf3n",
   "Chat History": "Historie chatu",
+  "Chat actions": "Akce chatu",
   "Chat commands": "P\u0159\xedkazy chatu",
   "Check the text for errors in grammar, spelling, and punctuation.": "Kontrola textu z hlediska gramatiky, pravopisu a interpunkce.",
   "Chinese (Simplified)": "\u010c\xedn\u0161tina (zjednodu\u0161en\xe1)",
@@ -151,5 +152,6 @@ tinymce.addI18n("cs", {
   "View details": "Zobrazit podrobnosti",
   "Web search": "Vyhled\xe1v\xe1n\xed na webu",
   "Web search:": "Vyhled\xe1v\xe1n\xed na webu:",
-  "Yes": "Ano"
+  "Yes": "Ano",
+  "{0} pending": "\u010cek\xe1 na vy\u0159\xedzen\xed: {0}"
 });

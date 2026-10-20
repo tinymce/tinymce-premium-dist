@@ -4,7 +4,7 @@
  * Copyright (c) 2023 Ephox Corporation DBA Tiny Technologies, Inc.
  * Licensed under the Tiny commercial license. See https://www.tiny.cloud/legal/
  *
- * Version: 8.11.0-1280
+ * Version: 8.11.0-3
  */
 
 @keyframes tox-rotation {
@@ -87,7 +87,6 @@ iframe.tox-tinymceai__annotation--removed,
 .tox-tinymceai__annotation--modified:has(img, video, iframe, .mce-object, .mce-preview-object),
 .tox-tinymceai__annotation--removed:has(img, video, iframe, .mce-object, .mce-preview-object) {
   padding-block: 0;
-  line-height: 0;
 }
 .tox-tinymceai__annotation--added:has(img, video, iframe, .mce-object, .mce-preview-object) img,
 .tox-tinymceai__annotation--modified:has(img, video, iframe, .mce-object, .mce-preview-object) img,
@@ -1123,7 +1122,6 @@ iframe.tox-suggestededits__annotation--removed,
 .tox-suggestededits__annotation--modified:has(img, video, iframe, .mce-object, .mce-preview-object),
 .tox-suggestededits__annotation--removed:has(img, video, iframe, .mce-object, .mce-preview-object) {
   padding-block: 0;
-  line-height: 0;
 }
 .tox-suggestededits__annotation--added:has(img, video, iframe, .mce-object, .mce-preview-object) img,
 .tox-suggestededits__annotation--modified:has(img, video, iframe, .mce-object, .mce-preview-object) img,

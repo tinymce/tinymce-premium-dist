@@ -43,6 +43,7 @@ tinymce.addI18n("pt-BR", {
   "Change length": "Mudar comprimento",
   "Change tone": "Mudar tom",
   "Chat History": "Hist\xf3rico de conversas",
+  "Chat actions": "A\xe7\xf5es da conversa",
   "Chat commands": "Comandos da conversa",
   "Check the text for errors in grammar, spelling, and punctuation.": "Verifique se o texto tem erros de gram\xe1tica, ortografia e pontua\xe7\xe3o.",
   "Chinese (Simplified)": "Chin\xeas (simplificado)",
@@ -151,7 +152,8 @@ tinymce.addI18n("pt-BR", {
   "View details": "Ver detalhes",
   "Web search": "Pesquisa na web",
   "Web search:": "Pesquisa na web:",
-  "Yes": "Sim"
+  "Yes": "Sim",
+  "{0} pending": "{0} pendente(s)"
 });
 
 console.warn('TinyMCE language code "pt_BR" is deprecated, please use "pt-BR" instead.');

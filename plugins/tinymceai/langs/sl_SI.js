@@ -43,6 +43,7 @@ tinymce.addI18n("sl-SI", {
   "Change length": "Sprememba dol\u017eine",
   "Change tone": "Sprememba tona",
   "Chat History": "Zgodovina klepetov",
+  "Chat actions": "Dejanja v klepetu",
   "Chat commands": "Ukazi za klepet",
   "Check the text for errors in grammar, spelling, and punctuation.": "Iskanje napak glede slovnice, \u010drkovanja in lo\u010dil v besedilu.",
   "Chinese (Simplified)": "kitaj\u0161\u010dina (poenostavljena)",
@@ -151,7 +152,8 @@ tinymce.addI18n("sl-SI", {
   "View details": "Prika\u017ei podrobnosti",
   "Web search": "Spletno iskanje",
   "Web search:": "Spletno iskanje:",
-  "Yes": "Da"
+  "Yes": "Da",
+  "{0} pending": "{0} v \u010dakanju"
 });
 
 console.warn('TinyMCE language code "sl_SI" is deprecated, please use "sl-SI" instead.');

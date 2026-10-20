@@ -43,6 +43,7 @@ tinymce.addI18n("hr", {
   "Change length": "Promijeni duljinu",
   "Change tone": "Promijeni ton",
   "Chat History": "Povijest razgovora",
+  "Chat actions": "Radnje u razgovoru",
   "Chat commands": "Naredbe razgovora",
   "Check the text for errors in grammar, spelling, and punctuation.": "Provjera teksta u pogledu gramati\u010dkih, pravopisnih i interpunkcijskih pogre\u0161aka.",
   "Chinese (Simplified)": "Kineski (pojednostavljeni)",
@@ -151,5 +152,6 @@ tinymce.addI18n("hr", {
   "View details": "Prika\u017ei pojedinosti",
   "Web search": "Web-pretra\u017eivanje",
   "Web search:": "Web-pretra\u017eivanje:",
-  "Yes": "Da"
+  "Yes": "Da",
+  "{0} pending": "{0} na \u010dekanju"
 });

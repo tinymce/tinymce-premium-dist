@@ -43,6 +43,7 @@ tinymce.addI18n("eu", {
   "Change length": "Aldatu luzera",
   "Change tone": "Aldatu tonua",
   "Chat History": "Txat-historia",
+  "Chat actions": "Txateko ekintzak",
   "Chat commands": "Txateko aginduak",
   "Check the text for errors in grammar, spelling, and punctuation.": "Egiaztatu testuan gramatika-, ortografia- eta puntuazio-errorerik dagoen.",
   "Chinese (Simplified)": "Txinera (sinplifikatua)",
@@ -151,5 +152,6 @@ tinymce.addI18n("eu", {
   "View details": "Ikusi xehetasunak",
   "Web search": "Sareko bilaketa",
   "Web search:": "Sareko bilaketa:",
-  "Yes": "Bai"
+  "Yes": "Bai",
+  "{0} pending": "{0} zain"
 });

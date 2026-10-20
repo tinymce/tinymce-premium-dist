@@ -43,6 +43,7 @@ tinymce.addI18n("hu-HU", {
   "Change length": "Hossz\xfas\xe1g m\xf3dos\xedt\xe1sa",
   "Change tone": "Hangv\xe9tel megv\xe1ltoztat\xe1sa",
   "Chat History": "Cseveg\xe9si el\u0151zm\xe9nyek",
+  "Chat actions": "Cseveg\xe9si m\u0171veletek",
   "Chat commands": "Cseveg\xe9si parancsok",
   "Check the text for errors in grammar, spelling, and punctuation.": "Ellen\u0151rzi a sz\xf6veget a nyelvtan, helyes\xedr\xe1s \xe9s \xedr\xe1sjelek szempontj\xe1b\xf3l.",
   "Chinese (Simplified)": "K\xednai (egyszer\u0171s\xedtett)",
@@ -151,5 +152,6 @@ tinymce.addI18n("hu-HU", {
   "View details": "R\xe9szletek megtekint\xe9se",
   "Web search": "Webes keres\xe9s",
   "Web search:": "Webes keres\xe9s:",
-  "Yes": "Igen"
+  "Yes": "Igen",
+  "{0} pending": "{0} f\xfcgg\u0151ben"
 });

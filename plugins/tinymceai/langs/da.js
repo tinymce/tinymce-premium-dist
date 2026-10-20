@@ -43,6 +43,7 @@ tinymce.addI18n("da", {
   "Change length": "\xc6ndr l\xe6ngde",
   "Change tone": "\xc6ndr tone",
   "Chat History": "Chathistorik",
+  "Chat actions": "Chathandlinger",
   "Chat commands": "Chatkommandoer",
   "Check the text for errors in grammar, spelling, and punctuation.": "Tjek teksten for fejl med hensyn til grammatik, stavem\xe5de og tegns\xe6tning.",
   "Chinese (Simplified)": "Kinesisk (forenklet)",
@@ -151,5 +152,6 @@ tinymce.addI18n("da", {
   "View details": "Vis detaljer",
   "Web search": "Webs\xf8gning",
   "Web search:": "Webs\xf8gning:",
-  "Yes": "Ja"
+  "Yes": "Ja",
+  "{0} pending": "{0} venter"
 });

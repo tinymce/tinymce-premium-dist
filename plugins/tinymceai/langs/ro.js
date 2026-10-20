@@ -43,6 +43,7 @@ tinymce.addI18n("ro", {
   "Change length": "Modificare lungime",
   "Change tone": "Modificare ton",
   "Chat History": "Istoric chat",
+  "Chat actions": "Ac\u021biuni chat",
   "Chat commands": "Comenzi chat",
   "Check the text for errors in grammar, spelling, and punctuation.": "Verifica\u021bi textul pentru gre\u0219eli gramaticale, de ortografie \u0219i punctua\u021bie.",
   "Chinese (Simplified)": "Chinez\u0103 (Simplificat\u0103)",
@@ -151,5 +152,6 @@ tinymce.addI18n("ro", {
   "View details": "Vizualizare detalii",
   "Web search": "C\u0103utare pe web",
   "Web search:": "C\u0103utare pe web:",
-  "Yes": "Da"
+  "Yes": "Da",
+  "{0} pending": "{0} \xeen a\u0219teptare"
 });

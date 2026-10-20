@@ -43,6 +43,7 @@ tinymce.addI18n("sk", {
   "Change length": "Zmeni\u0165 d\u013a\u017eku",
   "Change tone": "Zmeni\u0165 t\xf3n",
   "Chat History": "Hist\xf3ria chatu",
+  "Chat actions": "Akcie chatu",
   "Chat commands": "Pr\xedkazy chatu",
   "Check the text for errors in grammar, spelling, and punctuation.": "Skontroluje, \u010di v texte nie s\xfa gramatick\xe9, pravopisn\xe9 a interpunk\u010dn\xe9 chyby.",
   "Chinese (Simplified)": "\u010c\xedn\u0161tina (zjednodu\u0161en\xe1)",
@@ -151,5 +152,6 @@ tinymce.addI18n("sk", {
   "View details": "Zobrazi\u0165 podrobnosti",
   "Web search": "Vyh\u013ead\xe1vanie na webe",
   "Web search:": "Vyh\u013ead\xe1vanie na webe:",
-  "Yes": "\xc1no"
+  "Yes": "\xc1no",
+  "{0} pending": "{0} \u010dak\xe1"
 });

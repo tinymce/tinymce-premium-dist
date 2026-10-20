@@ -43,6 +43,7 @@ tinymce.addI18n("nb-NO", {
   "Change length": "Endre lengde",
   "Change tone": "Endre tone",
   "Chat History": "Chatlogg",
+  "Chat actions": "Chathandlinger",
   "Chat commands": "Chatkommandoer",
   "Check the text for errors in grammar, spelling, and punctuation.": "Kontroller teksten for feil i grammatikk, stavem\xe5te og tegnsetting.",
   "Chinese (Simplified)": "Kinesisk (forenklet)",
@@ -151,7 +152,8 @@ tinymce.addI18n("nb-NO", {
   "View details": "Vis detaljer",
   "Web search": "Netts\xf8k",
   "Web search:": "Netts\xf8k:",
-  "Yes": "Ja"
+  "Yes": "Ja",
+  "{0} pending": "{0} venter"
 });
 
 console.warn('TinyMCE language code "nb_NO" is deprecated, please use "nb-NO" instead.');

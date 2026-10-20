@@ -43,6 +43,7 @@ tinymce.addI18n("zh-TW", {
   "Change length": "\u8abf\u6574\u9577\u5ea6",
   "Change tone": "\u8abf\u6574\u8a9e\u6c23",
   "Chat History": "\u5c0d\u8a71\u8a18\u9304",
+  "Chat actions": "\u5c0d\u8a71\u52d5\u4f5c",
   "Chat commands": "\u5c0d\u8a71\u6307\u4ee4",
   "Check the text for errors in grammar, spelling, and punctuation.": "\u6aa2\u67e5\u6587\u5b57\u4e2d\u7684\u6587\u6cd5\u3001\u62fc\u5b57\u548c\u6a19\u9ede\u7b26\u865f\u932f\u8aa4\u3002",
   "Chinese (Simplified)": "\u7c21\u9ad4\u4e2d\u6587",
@@ -151,5 +152,6 @@ tinymce.addI18n("zh-TW", {
   "View details": "\u67e5\u770b\u8a73\u7d30\u8cc7\u6599",
   "Web search": "\u7db2\u8def\u641c\u5c0b",
   "Web search:": "\u7db2\u8def\u641c\u5c0b\uff1a",
-  "Yes": "\u662f"
+  "Yes": "\u662f",
+  "{0} pending": "{0} \u9805\u5f85\u8655\u7406"
 });

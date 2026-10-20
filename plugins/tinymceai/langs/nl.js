@@ -43,6 +43,7 @@ tinymce.addI18n("nl", {
   "Change length": "Lengte wijzigen",
   "Change tone": "Toon wijzigen",
   "Chat History": "Chatgeschiedenis",
+  "Chat actions": "Chatacties",
   "Chat commands": "Chatopdrachten",
   "Check the text for errors in grammar, spelling, and punctuation.": "Controleer de tekst op fouten in grammatica, spelling en interpunctie.",
   "Chinese (Simplified)": "Chinees (vereenvoudigd)",
@@ -151,5 +152,6 @@ tinymce.addI18n("nl", {
   "View details": "Details weergeven",
   "Web search": "Zoeken op het web",
   "Web search:": "Zoeken op het web:",
-  "Yes": "Ja"
+  "Yes": "Ja",
+  "{0} pending": "{0} wachtend"
 });

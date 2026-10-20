@@ -43,6 +43,7 @@ tinymce.addI18n("zh-CN", {
   "Change length": "\u66f4\u6539\u957f\u5ea6",
   "Change tone": "\u66f4\u6539\u8bed\u6c14",
   "Chat History": "\u804a\u5929\u5386\u53f2",
+  "Chat actions": "\u804a\u5929\u64cd\u4f5c",
   "Chat commands": "\u804a\u5929\u547d\u4ee4",
   "Check the text for errors in grammar, spelling, and punctuation.": "\u68c0\u67e5\u6587\u672c\u4e2d\u662f\u5426\u5b58\u5728\u8bed\u6cd5\u3001\u62fc\u5199\u548c\u6807\u70b9\u7b26\u53f7\u65b9\u9762\u7684\u9519\u8bef\u3002",
   "Chinese (Simplified)": "\u7b80\u4f53\u4e2d\u6587",
@@ -151,7 +152,8 @@ tinymce.addI18n("zh-CN", {
   "View details": "\u67e5\u770b\u8be6\u7ec6\u4fe1\u606f",
   "Web search": "\u7f51\u7edc\u641c\u7d22",
   "Web search:": "\u7f51\u7edc\u641c\u7d22\uff1a",
-  "Yes": "\u662f"
+  "Yes": "\u662f",
+  "{0} pending": "{0} \u4e2a\u5f85\u5904\u7406"
 });
 
 console.warn('TinyMCE language code "zh_CN" is deprecated, please use "zh-CN" instead.');

@@ -43,6 +43,7 @@ tinymce.addI18n("it", {
   "Change length": "Cambia lunghezza",
   "Change tone": "Cambia tono",
   "Chat History": "Cronologia chat",
+  "Chat actions": "Azioni chat",
   "Chat commands": "Comandi di chat",
   "Check the text for errors in grammar, spelling, and punctuation.": "Controlla il testo per individuare eventuali errori di grammatica, ortografia e punteggiatura.",
   "Chinese (Simplified)": "Cinese (semplificato)",
@@ -151,5 +152,6 @@ tinymce.addI18n("it", {
   "View details": "Mostra i dettagli",
   "Web search": "Ricerca sul web",
   "Web search:": "Ricerca sul web:",
-  "Yes": "S\xec"
+  "Yes": "S\xec",
+  "{0} pending": "{0} in sospeso"
 });

@@ -43,6 +43,7 @@ tinymce.addI18n("sv-SE", {
   "Change length": "\xc4ndra l\xe4ngd",
   "Change tone": "\xc4ndra tonfall",
   "Chat History": "Chatthistorik",
+  "Chat actions": "Chatt\xe5tg\xe4rder",
   "Chat commands": "Chattkommandon",
   "Check the text for errors in grammar, spelling, and punctuation.": "Kontrollera om det finns fel med grammatik, stavning och skiljetecken i texten.",
   "Chinese (Simplified)": "Kinesiska (f\xf6renklad)",
@@ -151,7 +152,8 @@ tinymce.addI18n("sv-SE", {
   "View details": "Visa information",
   "Web search": "Webbs\xf6kning",
   "Web search:": "Webbs\xf6kning:",
-  "Yes": "Ja"
+  "Yes": "Ja",
+  "{0} pending": "{0} v\xe4ntande"
 });
 
 console.warn('TinyMCE language code "sv_SE" is deprecated, please use "sv-SE" instead.');

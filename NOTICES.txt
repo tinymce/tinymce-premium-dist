@@ -21,7 +21,7 @@ js-beautify
 repo: https://github.com/beautifier/js-beautify
 owner: Einar Lielmanis [einar@beautifier.io](mailto:einar@beautifier.io)
 license: MIT
-version: 1.15.1
+version: 2.0.3
 forked by Tiny: No
 
 ## powerpaste
@@ -44,7 +44,7 @@ dompurify
 repo: https://github.com/cure53/DOMPurify
 owner: Mario Heiderich
 license: MPL-2.0 OR Apache-2.0
-version: 3.3.2
+version: 3.4.17
 forked by Tiny: No
 
 ## tinydrive
@@ -89,7 +89,7 @@ typograf
 repo: https://github.com/typograf/typograf
 owner: Denis Seleznev (hcodes)
 license: MIT
-version: 7.3.0
+version: 7.8.0
 forked by Tiny: No
 
 ## revisionhistory
@@ -112,7 +112,7 @@ preact
 repo: https://github.com/preactjs/preact
 owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
 license: MIT
-version: 10.23.0
+version: 10.29.8
 forked by Tiny: No
 
 ## export
@@ -203,7 +203,7 @@ preact
 repo: https://github.com/preactjs/preact
 owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
 license: MIT
-version: 10.23.0
+version: 10.29.8
 forked by Tiny: No
 
 ## tinycomments
@@ -219,14 +219,14 @@ preact
 repo: https://github.com/preactjs/preact
 owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
 license: MIT
-version: 10.23.0
+version: 10.29.8
 forked by Tiny: No
 
 nanostores
 repo: https://github.com/nanostores/nanostores
 owner: Andrey Sitnik [andrey@sitnik.ru](mailto:andrey@sitnik.ru)
 license: MIT
-version: 0.10.3
+version: 1.5.4
 forked by Tiny: No
 
 radix-ui
@@ -242,7 +242,7 @@ preact
 repo: https://github.com/preactjs/preact
 owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
 license: MIT
-version: 10.23.0
+version: 10.29.8
 forked by Tiny: No
 
 marked
@@ -256,21 +256,21 @@ valibot
 repo: https://github.com/open-circle/valibot
 owner: Fabian Hiller
 license: MIT
-version: 1.1.0
+version: 1.5.0
 forked by Tiny: No
 
 zustand
 repo: https://github.com/pmndrs/zustand
 owner: Paul Henschel
 license: MIT
-version: 5.0.10
+version: 5.0.15
 forked by Tiny: No
 
 immer
 repo: https://github.com/immerjs/immer
 owner: Michel Weststrate
 license: MIT
-version: 10.1.1
+version: 11.1.21
 forked by Tiny: No
 
 ## suggestededits
@@ -293,14 +293,14 @@ preact
 repo: https://github.com/preactjs/preact
 owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
 license: MIT
-version: 10.23.0
+version: 10.29.8
 forked by Tiny: No
 
 immer
 repo: https://github.com/immerjs/immer
 owner: Michel Weststrate
 license: MIT
-version: 10.1.1
+version: 11.1.21
 forked by Tiny: No
 
 ## uploadcare
@@ -309,7 +309,7 @@ forked by Tiny: No
 repo: https://github.com/uploadcare/uploadcare-js-api-clients
 owner: Uploadcare
 license: MIT
-version: 6.14.2
+version: 6.23.0
 forked by Tiny: No
 
 ## Skins and Icons

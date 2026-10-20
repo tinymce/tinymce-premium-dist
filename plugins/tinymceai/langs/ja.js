@@ -43,6 +43,7 @@ tinymce.addI18n("ja", {
   "Change length": "\u9577\u3055\u3092\u5909\u66f4",
   "Change tone": "\u53e3\u8abf\u3092\u5909\u66f4",
   "Chat History": "\u30c1\u30e3\u30c3\u30c8\u5c65\u6b74",
+  "Chat actions": "\u30c1\u30e3\u30c3\u30c8\u306e\u64cd\u4f5c",
   "Chat commands": "\u30c1\u30e3\u30c3\u30c8\u30b3\u30de\u30f3\u30c9",
   "Check the text for errors in grammar, spelling, and punctuation.": "\u30c6\u30ad\u30b9\u30c8\u306e\u6587\u6cd5\u3001\u30b9\u30da\u30eb\u3001\u53e5\u8aad\u70b9\u306e\u8aa4\u308a\u3092\u30c1\u30a7\u30c3\u30af\u3057\u307e\u3059\u3002",
   "Chinese (Simplified)": "\u4e2d\u56fd\u8a9e (\u7c21\u4f53\u5b57)",
@@ -151,5 +152,6 @@ tinymce.addI18n("ja", {
   "View details": "\u8a73\u7d30\u3092\u8868\u793a",
   "Web search": "\u30a6\u30a7\u30d6\u691c\u7d22",
   "Web search:": "\u30a6\u30a7\u30d6\u691c\u7d22:",
-  "Yes": "\u306f\u3044"
+  "Yes": "\u306f\u3044",
+  "{0} pending": "{0}\u4ef6\u306e\u4fdd\u7559\u4e2d"
 });

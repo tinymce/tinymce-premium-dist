@@ -43,6 +43,7 @@ tinymce.addI18n("ko-KR", {
   "Change length": "\uae38\uc774 \ubcc0\uacbd",
   "Change tone": "\uc5b4\uc870 \ubcc0\uacbd",
   "Chat History": "\ucc44\ud305 \uae30\ub85d",
+  "Chat actions": "\ucc44\ud305 \uc791\uc5c5",
   "Chat commands": "\ucc44\ud305 \uba85\ub839",
   "Check the text for errors in grammar, spelling, and punctuation.": "\ubb38\ubc95, \ucca0\uc790 \ubc0f \uad6c\ub450\uc810 \uc624\ub958\uac00 \uc788\ub294\uc9c0 \ud14d\uc2a4\ud2b8\ub97c \ud655\uc778\ud558\uc138\uc694.",
   "Chinese (Simplified)": "\uc911\uad6d\uc5b4(\uac04\uccb4)",
@@ -151,7 +152,8 @@ tinymce.addI18n("ko-KR", {
   "View details": "\uc138\ubd80 \uc815\ubcf4 \ubcf4\uae30",
   "Web search": "\uc6f9 \uac80\uc0c9",
   "Web search:": "\uc6f9 \uac80\uc0c9:",
-  "Yes": "\uc608"
+  "Yes": "\uc608",
+  "{0} pending": "{0}\uac1c \ubcf4\ub958 \uc911"
 });
 
 console.warn('TinyMCE language code "ko_KR" is deprecated, please use "ko-KR" instead.');

@@ -43,6 +43,7 @@ tinymce.addI18n("ca", {
   "Change length": "Canvia la longitud",
   "Change tone": "Canvia el to",
   "Chat History": "Historial de xats",
+  "Chat actions": "Accions al xat",
   "Chat commands": "Ordres del xat",
   "Check the text for errors in grammar, spelling, and punctuation.": "Revisa si el text cont\xe9 errors gramaticals, ortogr\xe0fics o de puntuaci\xf3.",
   "Chinese (Simplified)": "Xin\xe8s (simplificat)",
@@ -151,5 +152,6 @@ tinymce.addI18n("ca", {
   "View details": "Mostra els detalls",
   "Web search": "Cerca al web",
   "Web search:": "Cerca al web:",
-  "Yes": "S\xed"
+  "Yes": "S\xed",
+  "{0} pending": "Pendents: {0}"
 });

@@ -43,6 +43,7 @@ tinymce.addI18n("pl", {
   "Change length": "Zmie\u0144 d\u0142ugo\u015b\u0107",
   "Change tone": "Zmie\u0144 ton",
   "Chat History": "Historia czat\xf3w",
+  "Chat actions": "Dzia\u0142ania czatu",
   "Chat commands": "Polecenia czatu",
   "Check the text for errors in grammar, spelling, and punctuation.": "Sprawd\u017a tekst pod wzgl\u0119dem b\u0142\u0119d\xf3w gramatycznych, ortograficznych i interpunkcyjnych.",
   "Chinese (Simplified)": "Chi\u0144ski (uproszczony)",
@@ -151,5 +152,6 @@ tinymce.addI18n("pl", {
   "View details": "Wy\u015bwietl szczeg\xf3\u0142y",
   "Web search": "Wyszukiwanie w Internecie",
   "Web search:": "Wyszukiwanie w Internecie:",
-  "Yes": "Tak"
+  "Yes": "Tak",
+  "{0} pending": "Oczekuj\u0105ce: {0}"
 });

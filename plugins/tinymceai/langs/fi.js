@@ -43,6 +43,7 @@ tinymce.addI18n("fi", {
   "Change length": "Vaihda pituutta",
   "Change tone": "Vaihda s\xe4vy\xe4",
   "Chat History": "Keskusteluhistoria",
+  "Chat actions": "Keskustelun toiminnot",
   "Chat commands": "Keskustelun komennot",
   "Check the text for errors in grammar, spelling, and punctuation.": "Tarkista tekstin kielioppi, oikeinkirjoitus ja v\xe4limerkkivirheet.",
   "Chinese (Simplified)": "Kiina (yksinkertaistettu)",
@@ -146,10 +147,11 @@ tinymce.addI18n("fi", {
   "Translate": "K\xe4\xe4nn\xe4",
   "Try again": "Yrit\xe4 uudelleen",
   "Unpin": "Irrota",
-  "Used connected tools for this response": "",
+  "Used connected tools for this response": "Vastauksen koostamiseen k\xe4ytettiin yhdistettyj\xe4 ty\xf6kaluja",
   "View Chat History": "N\xe4yt\xe4 keskusteluhistoria",
   "View details": "N\xe4yt\xe4 yksityiskohtaiset tiedot",
   "Web search": "Haku verkosta",
   "Web search:": "Haku verkosta:",
-  "Yes": "Kyll\xe4"
+  "Yes": "Kyll\xe4",
+  "{0} pending": "{0} odottaa"
 });

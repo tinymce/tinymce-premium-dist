@@ -43,6 +43,7 @@ tinymce.addI18n("tr", {
   "Change length": "Uzunlu\u011fu de\u011fi\u015ftir",
   "Change tone": "Tonu de\u011fi\u015ftir",
   "Chat History": "Sohbet Ge\xe7mi\u015fi",
+  "Chat actions": "Sohbet eylemleri",
   "Chat commands": "Sohbet komutlar\u0131",
   "Check the text for errors in grammar, spelling, and punctuation.": "Metni dil bilgisi, yaz\u0131m ve noktalama hatalar\u0131 i\xe7in kontrol edin.",
   "Chinese (Simplified)": "\xc7ince (Basitle\u015ftirilmi\u015f)",
@@ -151,5 +152,6 @@ tinymce.addI18n("tr", {
   "View details": "Detaylar\u0131 g\xf6r\xfcnt\xfcle",
   "Web search": "Web aramas\u0131",
   "Web search:": "Web aramas\u0131:",
-  "Yes": "Evet"
+  "Yes": "Evet",
+  "{0} pending": "{0} de\u011fi\u015fiklik bekliyor"
 });
