@@ -3,91 +3,196 @@ Below is a list of third party libraries that are used:
 
 ## advcode
 
-codemirror
-repo: https://github.com/codemirror/CodeMirror
-owner: Marijn Haverbeke
+@codemirror/*
+repo: https://github.com/codemirror
+owner: Copyright (C) 2018-2021 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+contact: marijn@haverbeke.berlin
 license: MIT
-version: 6.x
+version: autocomplete 6.20.3, commands 6.11.1, lang-css 6.3.1, lang-html 6.4.12, lang-javascript 6.2.5, language 6.13.1, search 6.7.2, state 6.7.6, theme-one-dark 6.1.3, view 6.43.14
 forked by Tiny: No
 
-highlight
-repo: https://github.com/lezer-parser/highlight
-owner: Marijn Haverbeke
+@lezer/*
+repo: https://github.com/lezer-parser
+owner: Copyright (C) 2018 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+contact: marijn@haverbeke.berlin
 license: MIT
-version: 1.2.0
+version: common 1.5.2, css 1.3.3, highlight 1.2.5, html 1.3.13, javascript 1.5.4, lr 1.4.10
+forked by Tiny: No
+
+@marijn/find-cluster-break
+repo: https://github.com/marijnh/find-cluster-break
+owner: Copyright (C) 2024 by Marijn Haverbeke <marijn@haverbeke.berlin>
+contact: marijn@haverbeke.berlin
+license: MIT
+version: 1.0.2
+forked by Tiny: No
+
+crelt
+repo: https://github.com/marijnh/crelt
+owner: Copyright (C) 2020 by Marijn Haverbeke <marijn@haverbeke.berlin>
+contact: marijn@haverbeke.berlin
+license: MIT
+version: 1.0.6
 forked by Tiny: No
 
 js-beautify
 repo: https://github.com/beautifier/js-beautify
-owner: Einar Lielmanis [einar@beautifier.io](mailto:einar@beautifier.io)
+owner: Copyright (c) 2007-2018 Einar Lielmanis, Liam Newman, and contributors.
+contact: einar@beautifier.io
 license: MIT
 version: 2.0.3
+forked by Tiny: No
+
+style-mod
+repo: https://github.com/marijnh/style-mod
+owner: Copyright (C) 2018 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+contact: marijn@haverbeke.berlin
+license: MIT
+version: 4.1.3
+forked by Tiny: No
+
+w3c-keyname
+repo: https://github.com/marijnh/w3c-keyname
+owner: Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+contact: marijn@haverbeke.berlin
+license: MIT
+version: 2.2.8
 forked by Tiny: No
 
 ## powerpaste
 
 ocamlnet
 repo: https://gitlab.com/gerdstolpmann/lib-ocamlnet3
-owner: Gerd Stolpmann  <gerd@gerdpro.fritz.box>
+owner: Copyright (c) 2001-2006 Patrick Doane and Gerd Stolpmann
 license: zlib-acknowledgement, BSD-3-Clause and GPL-2.0-only
 version: 4.1.9
 forked by Tiny: YES, extracted Netstring code from original (https://github.com/tinymce/ocamlnet-fork)
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 dompurify
 repo: https://github.com/cure53/DOMPurify
-owner: Mario Heiderich
+owner: Copyright (c) Cure53 and other contributors
+contact: mario@cure53.de
 license: MPL-2.0 OR Apache-2.0
 version: 3.4.17
 forked by Tiny: No
 
 ## tinydrive
 
-pdf.js
-repo: https://github.com/mozilla/pdf.js/
-owner: Mozilla
+pdfjs-dist
+repo: https://github.com/mozilla/pdfjs-dist
+owner: Copyright 2021 Mozilla Foundation
 license: Apache-2.0
 version: 2.10.377
 forked by Tiny: No
 
 ## mediaembed
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 ## pageembed
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 ## inlinecss
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 ## typography
 
 typograf
 repo: https://github.com/typograf/typograf
-owner: Denis Seleznev (hcodes)
+owner: © 2014–2025 Денис Селезнёв, <hcodes@yandex.ru>
+contact: hcodes@yandex.ru
 license: MIT
 version: 7.8.0
 forked by Tiny: No
@@ -96,220 +201,575 @@ forked by Tiny: No
 
 visual-dom-diff
 repo: https://github.com/Teamwork/visual-dom-diff
-owner: Greg Kubisa
+owner: Copyright (c) 2018 Teamwork.com
 license: MIT
-version: 0.7.3
+version: 0.7.3 (Tiny fork 0.7.3-rc)
 forked by Tiny: Yes
 
-diff-match-patch
+@dmsnell/diff-match-patch
 repo: https://github.com/dmsnell/diff-match-patch
-owner: Dennis Snell
-license: Apache
+owner: Copyright 2018 The diff-match-patch Authors.
+license: Apache-2.0
 version: 1.1.0
 forked by Tiny: No
 
 preact
 repo: https://github.com/preactjs/preact
-owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
+owner: Copyright (c) 2015-present Jason Miller
 license: MIT
 version: 10.29.8
 forked by Tiny: No
 
-## export
-
-html2pdf.js
-repo: https://github.com/eKoopmans/html2pdf.js
-owner: Erik Koopmans
-license: MIT
-version: 0.9.2
-forked by Tiny: Yes
-
 ## exportpdf
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 ## exportword
 
-specificity
+@bramus/specificity
 repo: https://github.com/bramus/specificity
-owner: Bramus Van Damme - https://www.bram.us/
+owner: Copyright (c) 2022 Bramus Van Damme - https://www.bram.us/
+contact: bramus@bram.us
 license: MIT
-version: 2.4.1
+version: 2.4.3
+forked by Tiny: No
+
+css-tree
+repo: https://github.com/csstree/csstree
+owner: Copyright (C) 2016-2026 by Roman Dvornov
+contact: rdvornov@gmail.com
+license: MIT
+version: 3.2.1
+forked by Tiny: No
+
+source-map-js
+repo: https://github.com/7rulnik/source-map-js
+owner: Copyright (c) 2009-2011, Mozilla Foundation and contributors
+contact: v7rulnik@gmail.com
+license: BSD-3-Clause
+version: 1.2.1
 forked by Tiny: No
 
 ## licensekeymanager
 
 asn1js
 repo: https://github.com/PeculiarVentures/ASN1.js
-owner: Peculiar Ventures, GMO GlobalSign (author: Yury Strozhevsky)
+owner: Copyright (c) 2014, GMO GlobalSign
+contact: yury@strozhevsky.com
 license: BSD-3-Clause
 version: 3.0.10
 forked by Tiny: No
 
 @peculiar/asn1-schema
-repo: https://github.com/PeculiarVentures/asn1-schema
-owner: Peculiar Ventures, LLC
+repo: https://github.com/PeculiarVentures/asn1-schema/tree/main/packages/schema
+owner: Copyright (c) 2020 PeculiarVentures, LLC
 license: MIT
 version: 2.8.0
 forked by Tiny: No
 
 @peculiar/asn1-x509
-repo: https://github.com/PeculiarVentures/asn1-schema
-owner: Peculiar Ventures, LLC
+repo: https://github.com/PeculiarVentures/asn1-schema/tree/main/packages/x509
+owner: Copyright (c) 2020 PeculiarVentures, LLC
 license: MIT
 version: 2.8.0
 forked by Tiny: No
 
-protobuf
+@bufbuild/protobuf
 repo: https://github.com/bufbuild/protobuf-es/tree/main/packages/protobuf
-owner: Buf Technologies, Inc. (https://github.com/bufbuild/protobuf-es/graphs/contributors)
-license: Apache-2.0
-version: 1.10.1
+owner: Copyright 2021-2026 Buf Technologies, Inc.
+license: Apache-2.0 AND BSD-3-Clause
+version: 2.16.0
+forked by Tiny: No
+
+pvtsutils
+repo: https://github.com/PeculiarVentures/pvtsutils
+owner: Copyright (c) 2017-2024 Peculiar Ventures, LLC
+license: MIT
+version: 1.3.6
+forked by Tiny: No
+
+pvutils
+repo: https://github.com/PeculiarVentures/pvutils
+owner: Copyright (c) 2016-2019, Peculiar Ventures
+contact: yury@strozhevsky.com
+license: MIT
+version: 1.1.5
+forked by Tiny: No
+
+tslib
+repo: https://github.com/Microsoft/tslib
+owner: Copyright (c) Microsoft Corporation.
+license: 0BSD
+version: 2.8.1
 forked by Tiny: No
 
 ## markdown
 
 marked
 repo: https://github.com/markedjs/marked
-owner: Christopher Jeffrey
+owner: Copyright (c) 2018+, MarkedJS (https://github.com/markedjs/)
 license: MIT
 version: 9.1.6
 forked by Tiny: No
 
 turndown
 repo: https://github.com/mixmark-io/turndown
-owner: Dom Christie
+owner: Copyright (c) 2017 Dom Christie
 license: MIT
-version: 7.1.3
+version: 7.2.4
 forked by Tiny: No
 
 ## math
 
 katex
 repo: https://github.com/KaTeX/KaTeX
-owner: https://github.com/KaTeX/KaTeX/graphs/contributors
+owner: Copyright (c) 2013-2020 Khan Academy and other contributors
 license: MIT
-version: 0.16.10
+version: 0.16.47
 forked by Tiny: No
 
 ## onboarding
 
 preact
 repo: https://github.com/preactjs/preact
-owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
+owner: Copyright (c) 2015-present Jason Miller
 license: MIT
 version: 10.29.8
 forked by Tiny: No
 
 ## tinycomments
 
-grapheme-splitter
-repo: https://github.com/orling/grapheme-splitter
-owner: Orlin Georgiev
+@floating-ui/core
+repo: https://github.com/floating-ui/floating-ui/tree/main/packages/core
+owner: Copyright (c) 2021-present Floating UI contributors
 license: MIT
-version: 1.0.4
+version: 1.7.5
 forked by Tiny: No
 
-preact
-repo: https://github.com/preactjs/preact
-owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
+@floating-ui/dom
+repo: https://github.com/floating-ui/floating-ui/tree/main/packages/dom
+owner: Copyright (c) 2021-present Floating UI contributors
 license: MIT
-version: 10.29.8
+version: 1.7.6
+forked by Tiny: No
+
+@floating-ui/react-dom
+repo: https://github.com/floating-ui/floating-ui/tree/main/packages/react-dom
+owner: Copyright (c) 2021-present Floating UI contributors
+license: MIT
+version: 2.1.8
+forked by Tiny: No
+
+@floating-ui/utils
+repo: https://github.com/floating-ui/floating-ui/tree/main/packages/utils
+owner: Copyright (c) 2021-present Floating UI contributors
+license: MIT
+version: 0.2.11
+forked by Tiny: No
+
+@nanostores/preact
+repo: https://github.com/nanostores/preact
+owner: Copyright 2020 Andrey Sitnik <andrey@sitnik.es>
+contact: andrey@sitnik.es
+license: MIT
+version: 1.1.1
+forked by Tiny: No
+
+@nanostores/query
+repo: https://github.com/nanostores/query
+owner: Copyright (c) 2022 Dan Kozlov
+contact: d.kzlv.ru@gmail.com
+license: MIT
+version: 0.3.4
+forked by Tiny: No
+
+@radix-ui/primitive
+repo: https://github.com/radix-ui/primitives/tree/main/packages/core/primitive
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.0
+forked by Tiny: No
+
+@radix-ui/react-collection
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/collection
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.0
+forked by Tiny: No
+
+@radix-ui/react-compose-refs
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/compose-refs
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.5
+forked by Tiny: No
+
+@radix-ui/react-context
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/context
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.3.0
+forked by Tiny: No
+
+@radix-ui/react-direction
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/direction
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.0
+forked by Tiny: No
+
+@radix-ui/react-dismissable-layer
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/dismissable-layer
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.1
+forked by Tiny: No
+
+@radix-ui/react-dropdown-menu
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/dropdown-menu
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 2.2.1
+forked by Tiny: No
+
+@radix-ui/react-focus-guards
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/focus-guards
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.0
+forked by Tiny: No
+
+@radix-ui/react-focus-scope
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/focus-scope
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.3.1
+forked by Tiny: No
+
+@radix-ui/react-id
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/id
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.4
+forked by Tiny: No
+
+@radix-ui/react-menu
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/menu
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 2.2.1
+forked by Tiny: No
+
+@radix-ui/react-popper
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/popper
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.4.0
+forked by Tiny: No
+
+@radix-ui/react-portal
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/portal
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.0
+forked by Tiny: No
+
+@radix-ui/react-presence
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/presence
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.11
+forked by Tiny: No
+
+@radix-ui/react-primitive
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/primitive
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 2.2.0
+forked by Tiny: No
+
+@radix-ui/react-roving-focus
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/roving-focus
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.1
+forked by Tiny: No
+
+@radix-ui/react-slot
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/slot
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.5.0
+forked by Tiny: No
+
+@radix-ui/react-tooltip
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/tooltip
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.4.1
+forked by Tiny: No
+
+@radix-ui/react-use-callback-ref
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-callback-ref
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.5
+forked by Tiny: No
+
+@radix-ui/react-use-controllable-state
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-controllable-state
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.3.0
+forked by Tiny: No
+
+@radix-ui/react-use-effect-event
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-effect-event
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 0.0.5
+forked by Tiny: No
+
+@radix-ui/react-use-is-hydrated
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-is-hydrated
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 0.1.3
+forked by Tiny: No
+
+@radix-ui/react-use-layout-effect
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-layout-effect
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.4
+forked by Tiny: No
+
+@radix-ui/react-use-size
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/use-size
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.1.5
+forked by Tiny: No
+
+@radix-ui/react-visually-hidden
+repo: https://github.com/radix-ui/primitives/tree/main/packages/react/visually-hidden
+owner: Copyright (c) 2022 WorkOS
+license: MIT
+version: 1.2.13
+forked by Tiny: No
+
+aria-hidden
+repo: https://github.com/theKashey/aria-hidden
+owner: Copyright (c) 2017 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 1.2.6
+forked by Tiny: No
+
+get-nonce
+repo: https://github.com/theKashey/get-nonce
+owner: Copyright (c) 2020 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 1.0.1
+forked by Tiny: No
+
+nanoevents
+repo: https://github.com/ai/nanoevents
+owner: Copyright 2016 Andrey Sitnik <andrey@sitnik.ru>
+contact: andrey@sitnik.ru
+license: MIT
+version: 9.1.0
 forked by Tiny: No
 
 nanostores
 repo: https://github.com/nanostores/nanostores
-owner: Andrey Sitnik [andrey@sitnik.ru](mailto:andrey@sitnik.ru)
+owner: Copyright 2020 Andrey Sitnik <andrey@sitnik.es>
+contact: andrey@sitnik.es
 license: MIT
-version: 1.5.4
+version: 1.5.5
 forked by Tiny: No
-
-radix-ui
-repo: https://github.com/radix-ui
-owner: https://workos.com/
-license: MIT
-version: 2.1.1
-forked by Tiny: No
-
-## tinymceai
 
 preact
 repo: https://github.com/preactjs/preact
-owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
+owner: Copyright (c) 2015-present Jason Miller
 license: MIT
 version: 10.29.8
 forked by Tiny: No
 
+react-remove-scroll
+repo: https://github.com/theKashey/react-remove-scroll
+owner: Copyright (c) 2017 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 2.7.2
+forked by Tiny: No
+
+react-remove-scroll-bar
+repo: https://github.com/theKashey/react-remove-scroll-bar
+owner: Copyright (c) Anton Korzunov <thekashey@gmail.com>
+contact: thekashey@gmail.com
+license: MIT
+version: 2.3.8
+forked by Tiny: No
+
+react-style-singleton
+repo: https://github.com/theKashey/react-style-singleton
+owner: Copyright (c) 2017 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 2.2.3
+forked by Tiny: No
+
+tslib
+repo: https://github.com/Microsoft/tslib
+owner: Copyright (c) Microsoft Corporation.
+license: 0BSD
+version: 2.8.1
+forked by Tiny: No
+
+use-callback-ref
+repo: https://github.com/theKashey/use-callback-ref/
+owner: Copyright (c) 2017 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 1.3.3
+forked by Tiny: No
+
+use-sidecar
+repo: https://github.com/theKashey/use-sidecar
+owner: Copyright (c) 2017 Anton Korzunov
+contact: thekashey@gmail.com
+license: MIT
+version: 1.1.3
+forked by Tiny: No
+
+## tinymceai
+
+@dmsnell/diff-match-patch
+repo: https://github.com/dmsnell/diff-match-patch
+owner: Copyright 2018 The diff-match-patch Authors.
+license: Apache-2.0
+version: 1.1.0
+forked by Tiny: No
+
+immer
+repo: https://github.com/immerjs/immer
+owner: Copyright (c) 2017 Michel Weststrate
+contact: info@michel.codes
+license: MIT
+version: 11.1.21
+forked by Tiny: No
+
 marked
 repo: https://github.com/markedjs/marked
-owner: Christopher Jeffrey
+owner: Copyright (c) 2018+, MarkedJS (https://github.com/markedjs/)
 license: MIT
 version: 9.1.6
 forked by Tiny: No
 
+preact
+repo: https://github.com/preactjs/preact
+owner: Copyright (c) 2015-present Jason Miller
+license: MIT
+version: 10.29.8
+forked by Tiny: No
+
 valibot
 repo: https://github.com/open-circle/valibot
-owner: Fabian Hiller
+owner: Copyright (c) Fabian Hiller
 license: MIT
 version: 1.5.0
 forked by Tiny: No
 
 zustand
 repo: https://github.com/pmndrs/zustand
-owner: Paul Henschel
+owner: Copyright (c) 2019 Paul Henschel
 license: MIT
 version: 5.0.15
-forked by Tiny: No
-
-immer
-repo: https://github.com/immerjs/immer
-owner: Michel Weststrate
-license: MIT
-version: 11.1.21
 forked by Tiny: No
 
 ## suggestededits
 
 visual-dom-diff
 repo: https://github.com/Teamwork/visual-dom-diff
-owner: Greg Kubisa
+owner: Copyright (c) 2018 Teamwork.com
 license: MIT
-version: 0.7.3
+version: 0.7.3 (Tiny fork 0.7.3-rc)
 forked by Tiny: Yes
 
-diff-match-patch
+@dmsnell/diff-match-patch
 repo: https://github.com/dmsnell/diff-match-patch
-owner: Dennis Snell
-license: Apache
+owner: Copyright 2018 The diff-match-patch Authors.
+license: Apache-2.0
 version: 1.1.0
-forked by Tiny: No
-
-preact
-repo: https://github.com/preactjs/preact
-owner: The Preact Authors (https://github.com/preactjs/preact/contributors)
-license: MIT
-version: 10.29.8
 forked by Tiny: No
 
 immer
 repo: https://github.com/immerjs/immer
-owner: Michel Weststrate
+owner: Copyright (c) 2017 Michel Weststrate
+contact: info@michel.codes
 license: MIT
 version: 11.1.21
 forked by Tiny: No
 
+preact
+repo: https://github.com/preactjs/preact
+owner: Copyright (c) 2015-present Jason Miller
+license: MIT
+version: 10.29.8
+forked by Tiny: No
+
 ## uploadcare
+
+@uploadcare/cname-prefix
+repo: https://github.com/uploadcare/uploadcare-js-api-clients
+owner: Copyright (c) 2025 Uploadcare Inc.
+license: MIT
+version: 6.23.0
+forked by Tiny: No
+
+@uploadcare/signed-uploads
+repo: https://github.com/uploadcare/uploadcare-js-api-clients
+owner: Copyright (c) 2025 Uploadcare Inc.
+license: MIT
+version: 6.23.0
+forked by Tiny: No
 
 @uploadcare/upload-client
 repo: https://github.com/uploadcare/uploadcare-js-api-clients
-owner: Uploadcare
+owner: Copyright (c) 2025 Uploadcare Inc.
 license: MIT
 version: 6.23.0
+forked by Tiny: No
+
+@uploadcare/uc-video
+repo: https://github.com/uploadcare/uc-video
+owner: Copyright (c) 2022 Uploadcare (hello@uploadcare.com). All rights reserved.
+license: MIT
+version: 0.5.1
 forked by Tiny: No
 
 ## Skins and Icons
