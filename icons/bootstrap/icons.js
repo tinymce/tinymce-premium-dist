@@ -7,7 +7,7 @@
  * This icon pack uses icons from the Bootstrap icon package, licensed under the MIT License.
  * https://github.com/twbs/icons
  *
- * Version: 8.11.0-12
+ * Version: 8.11.1-1
  */
 
 tinymce.IconManager.add('bootstrap', {

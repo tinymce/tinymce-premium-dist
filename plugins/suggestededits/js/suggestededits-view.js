@@ -4,7 +4,7 @@
  * Copyright (c) 2025 Ephox Corporation DBA Tiny Technologies, Inc.
  * Licensed under the Tiny commercial license. See https://www.tiny.cloud/legal/
  *
- * Version: 8.11.0-273
+ * Version: 8.11.1-1
  */
 
 /*!

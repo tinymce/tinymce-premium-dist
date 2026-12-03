@@ -7,7 +7,7 @@
  * This icon pack uses icons from the Jam icon package, licensed under the MIT License.
  * https://github.com/michaelampr/jam
  *
- * Version: 8.11.0-12
+ * Version: 8.11.1-1
  */
 
 tinymce.IconManager.add('jam', {

@@ -97,7 +97,7 @@ repo: https://github.com/cure53/DOMPurify
 owner: Copyright (c) Cure53 and other contributors
 contact: mario@cure53.de
 license: MPL-2.0 OR Apache-2.0
-version: 3.4.17
+version: 3.5.0
 forked by Tiny: No
 
 ## tinydrive

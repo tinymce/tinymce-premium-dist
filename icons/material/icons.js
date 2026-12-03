@@ -7,7 +7,7 @@
  * This icon pack uses icons from the Google material-design-icons package, licensed under the Apache License Version 2.0.
  * https://github.com/google/material-design-icons
  *
- * Version: 8.11.0-12
+ * Version: 8.11.1-1
  */
 
 tinymce.IconManager.add('material', {
